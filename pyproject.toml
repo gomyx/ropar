@@ -1,0 +1,4 @@
+[project]
+name = "ropar"
+version = "0.1.0"
+description = "ropar - literal string for TOML files, in Python"
