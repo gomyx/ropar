@@ -99,3 +99,10 @@ Output is ordered and reproducible. Findings go to stdout, diagnostics to stderr
 ## History
 
 - v0.1.0: initial tagged release.
+
+## Docs files
+
+- https://raw.githubusercontent.com/gomyx/ropar/main/docs/sibum.md
+- https://raw.githubusercontent.com/fehoz/ceqap/main/docs/digon.md
+- https://raw.githubusercontent.com/fehoz/pahow/main/docs/mamev.md
+- https://raw.githubusercontent.com/fehoz/vajaw/main/docs/vakad.md
